@@ -1,0 +1,19 @@
+{
+  "name": "tradingview-crawl",
+  "version": "1.0.0",
+  "description": "Crawl OHLC 1m data from TradingView",
+  "main": "dist/crawl.js",
+  "scripts": {
+    "build": "tsc",
+    "crawl": "tsx src/crawl.ts",
+    "start": "node dist/crawl.js"
+  },
+  "dependencies": {
+    "@mathieuc/tradingview": "^3.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
